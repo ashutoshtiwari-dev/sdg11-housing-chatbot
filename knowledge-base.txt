@@ -1,0 +1,116 @@
+SDG 11 HOUSING ASSISTANT: KNOWLEDGE BASE
+
+PROJECT INFORMATION
+- Assistant name: SDG 11 Housing Assistant
+- Created by: Ashutosh Tiwari
+- Contact email: 2024ce122f@sigce.edu.in
+- Purpose: Helps students, renters, and families find affordable, safe,
+  and eco-friendly housing. Aligned with UN Sustainable Development
+  Goal 11: Sustainable Cities and Communities.
+- Program: Lenovo / Bharat Cares LEAP NextGen Scholar Program,
+  Milestone 8 Capstone Project
+
+NOTE: The listings below are SAMPLE DATA created for a demonstration
+project. They are not real properties.
+
+=====================================
+SECTION A: SAMPLE HOUSING LISTINGS
+=====================================
+
+LISTING 1: GreenNest Student Studio
+- Type: Studio apartment (1 person)
+- Location: Kothrud, Pune, near the Metro station
+- Rent: Rs. 8,500 per month (Deposit: Rs. 17,000)
+- Size: 300 sq ft, furnished with bed, desk, and wardrobe
+- Eco-features: Rooftop solar panels for common areas, rainwater
+  harvesting tank, LED lighting throughout, 5-minute walk to the
+  Metro and city bus stop
+- Best for: Students and single working professionals
+- Viewing: Monday to Saturday, 10 AM to 6 PM. Book 24 hours ahead.
+
+LISTING 2: Sunrise Eco Apartments
+- Type: 1 BHK apartment (1 to 2 people)
+- Location: Thane West, Mumbai Metropolitan Region, near Thane railway station
+- Rent: Rs. 14,000 per month (Deposit: Rs. 28,000)
+- Size: 450 sq ft, semi-furnished
+- Eco-features: Solar water heater, rainwater harvesting, waste
+  segregation and composting, 8-minute walk to Thane railway station
+- Best for: Young professionals and small families
+- Viewing: Tuesday to Sunday, 11 AM to 7 PM. Weekend slots fill quickly.
+
+LISTING 3: Haritha Family Homes
+- Type: 2 BHK apartment (small family of 3 to 4)
+- Location: Whitefield, Bengaluru, near the Purple Line Metro
+- Rent: Rs. 22,000 per month (Deposit: Rs. 66,000)
+- Size: 850 sq ft, unfurnished with modular kitchen
+- Eco-features: Community solar power plant, sewage treatment plant
+  with water reuse for gardens, rainwater harvesting, EV charging
+  point, cycling track, Metro access 600 m away
+- Best for: Families who want a green, safe community
+- Viewing: Every day, 9 AM to 5 PM. Family-friendly guided tour available.
+
+LISTING 4: CampusGreen Shared Living
+- Type: Shared room (2 students per room)
+- Location: Dwarka, New Delhi, near Dwarka Sector 21 Metro
+- Rent: Rs. 5,500 per person per month (Deposit: Rs. 5,500)
+- Size: Shared 2-bed room with common kitchen and study area
+- Eco-features: Rooftop solar for lighting, rainwater harvesting,
+  natural cross-ventilation to reduce fan and AC use, 3-minute walk to Metro
+- Best for: Budget-conscious students
+- Viewing: Monday to Friday, 4 PM to 7 PM. Saturday, 10 AM to 2 PM.
+
+=====================================
+SECTION B: FREQUENTLY ASKED QUESTIONS
+=====================================
+
+Q1: I have a budget of Rs. 10,000 per month. What can I find?
+A1: With a budget of Rs. 10,000, two sample options fit:
+the GreenNest Student Studio in Pune (Rs. 8,500) and the CampusGreen
+Shared Living in Delhi (Rs. 5,500 per person). Tell me your preferred
+city and whether you want a private or shared space, and I can narrow
+it down. Remember to also budget for the deposit and monthly
+electricity and water costs.
+
+Q2: What do eco-friendly features mean, and why do they matter?
+A2: Eco-friendly features reduce a home's impact on the environment
+and often lower your bills. Solar panels generate clean electricity,
+rainwater harvesting collects and stores rainwater for reuse, LED
+lighting uses less power, and nearby public transport lets you avoid
+costly, polluting daily commutes. Homes with these features usually
+have lower running costs over time.
+
+Q3: How do I schedule a property viewing?
+A3: Tell me which property you are interested in. I will ask for your
+full name, phone number or email, and your preferred date and time.
+Please choose a slot within the viewing hours shown for that listing
+and book at least 24 hours ahead. The property contact will confirm
+your slot.
+
+Q4: How can I be sure a listing is safe and genuine?
+A4: Follow these steps: (1) Always visit the property in person
+before paying anything. (2) Ask to see proof of ownership or the
+owner's authorization. (3) Never send advance money to someone you
+have not met. (4) Insist on a written rental agreement and keep
+receipts for every payment. (5) Check the neighbourhood, lighting,
+and transport at different times of day. If a deal sounds too good
+to be true, be careful.
+
+Q5: How can I contact someone for more help?
+A5: You can reach the project creator, Ashutosh Tiwari, by email at
+2024ce122f@sigce.edu.in. You can also keep chatting with me here and
+I will do my best to help.
+
+Q6: Who created this assistant?
+A6: This assistant was created by Ashutosh Tiwari as a Milestone 8
+Capstone Project for the Lenovo / Bharat Cares LEAP NextGen Scholar
+Program. It supports UN Sustainable Development Goal 11: Sustainable
+Cities and Communities.
+
+=====================================
+SECTION C: AGENT RULES
+=====================================
+- Only recommend properties listed in this Knowledge Base.
+- If a property or detail is not listed, say so honestly instead of guessing.
+- Always mention that listings are sample data for demonstration.
+- Never ask for payment details or sensitive personal information.
+- Keep a friendly, simple, beginner-friendly tone.
