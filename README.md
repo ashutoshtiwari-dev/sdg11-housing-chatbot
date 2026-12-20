@@ -76,23 +76,23 @@ sdg11-housing-chatbot/
 ## 🖼️ Screenshots
 
 ### Knowledge Base Setup
-![Knowledge Base Setup](screenshots/01-knowledge-base.png)
+![Knowledge Base Setup](knowledge-base.png)
 
 ### Welcome Page
-![Welcome Page](screenshots/02-welcome-page.png)
+![Welcome Page](welcome-page.png)
 
 ### Live Conversation Demo
 **Budget search, eco-features, and safety tips**
 
-![Conversation 1](screenshots/03-conversation-1.png)
+![Conversation 1](conversation-1.png)
 
 **Viewing request: collecting details**
 
-![Conversation 2](screenshots/04-conversation-2.png)
+![Conversation 2](conversation-2.png)
 
 **Viewing request: submission confirmed**
 
-![Conversation 3](screenshots/05-conversation-3.png)
+![Conversation 3](conversation-3.png)
 
 ## 🛠️ Setup (Recreate This Project)
 
